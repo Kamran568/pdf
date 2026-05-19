@@ -1,0 +1,6 @@
+{
+  "name": "LaTeX Syllabus Lab Manual Portal",
+  "description": "Technical Writing using LaTeX (BCSL456D) laboratory companion app. Features full copyable experiment source codes, customized name/USN variables injection, interactive 99 Viva questions practicing, and direct PDF downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
